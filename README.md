@@ -3,7 +3,7 @@
 The public home, support and privacy pages for Weft, the cross stitch and needlepoint calculator. Plain HTML and CSS, served by GitHub Pages at https://mike-blackburn.github.io/weft-site/ (the app's code lives in a separate private repo).
 
 - `index.html` home page. When the App Store listing exists, swap the "Coming soon" line for the commented-out App Store button and put in the real app link.
-- `support.html` contact email and FAQ.
+- `support.html` contact email (weft@canecrow.net, a Porkbun forward) and FAQ.
 - `privacy.html` privacy policy. If the app ever adds analytics, accounts, iCloud sync or any network feature, update this page (and the App Store privacy answers) first.
 
 ## Optional: use your own domain (for example weft.yourdomain.com)
